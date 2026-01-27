@@ -210,10 +210,10 @@ __marimo__/
 .idea
 
 # data
-MassAI-Winter-Challenge/data/
+MassAI-Winter-Challenge/data/*
 
 # output
-MassAI-Winter-Challenge/output/
+MassAI-Winter-Challenge/output/*
 
 # legacy
 MassAI-Winter-Challenge/legacy/
